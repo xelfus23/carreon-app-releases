@@ -8,11 +8,10 @@ This repository hosts compiled Android `.apk` builds for the **Carreon Fitness G
 
 Pick the build that matches your device and environment:
 
-| Build | Target | Download | Release Tag |
+| Build | Target | Downloads | Release Tag |
 | :--- | :--- | :--- | :--- |
-| **Dev (Emulator)** | Android Emulator | [`carreon-gym-dev-emu.apk`](https://github.com/xelfus23/carreon-app-releases/releases/download/v1.0.0-dev-emu/carreon-gym-dev-emu.apk) | `v1.0.0-dev-emu` |
-| **Dev (Phone)** | Physical Android Device | [`carreon-gym-dev-phone.apk`](https://github.com/xelfus23/carreon-app-releases/releases/download/v1.0.0-dev-phone/carreon-gym-dev-phone.apk) | `v1.0.0-dev-phone` |
-| **Preview (Phone)** | Physical Android Device | [`carreon-gym-preview-phone.apk`](https://github.com/xelfus23/carreon-app-releases/releases/download/v1.0.0-preview-phone/carreon-gym-preview-phone.apk) | `v1.0.0-preview-phone` |
+| **Development Build** | Physical Android Device | [`carreon-gym-dev-phone.apk`](https://github.com/xelfus23/carreon-app-releases/releases/download/v1.0.0-dev-phone/carreon-gym-dev-phone.apk) | `v1.0.0-dev-phone` |
+| **Preview Build** | Physical Android Device | [`carreon-gym-preview-phone.apk`](https://github.com/xelfus23/carreon-app-releases/releases/download/v1.0.0-preview-phone/carreon-gym-preview-phone.apk) | `v1.0.0-preview-phone` |
 
 *(You can also browse all published versions on the [Releases page](https://github.com/xelfus23/carreon-app-releases/releases).)*
 
