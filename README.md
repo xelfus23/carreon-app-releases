@@ -10,8 +10,8 @@ Pick the build that matches your device and environment:
 
 | Build | Target | Downloads | Release Tag |
 | :--- | :--- | :--- | :--- |
-| **Development Build** | Physical Android Device | [`carreon-gym-dev-phone.apk`](https://github.com/xelfus23/carreon-app-releases/releases/download/v1.0.0-dev-phone/carreon-gym-dev-phone.apk) | `v1.0.0-dev-phone` |
-| **Preview Build** | Physical Android Device | [`carreon-gym-preview-phone.apk`](https://github.com/xelfus23/carreon-app-releases/releases/download/v1.0.0-preview-phone/carreon-gym-preview-phone.apk) | `v1.0.0-preview-phone` |
+| **Development Build** | Android | [`carreon-gym-dev-phone.apk`](https://github.com/xelfus23/carreon-app-releases/releases/download/v1.0.0-dev-phone/carreon-gym-dev-phone.apk) | `v1.0.0-dev-phone` |
+| **Preview Build** | Android | [`carreon-gym-preview-phone.apk`](https://github.com/xelfus23/carreon-app-releases/releases/download/v1.0.0-preview-phone/carreon-gym-preview-phone.apk) | `v1.0.0-preview-phone` |
 
 *(You can also browse all published versions on the [Releases page](https://github.com/xelfus23/carreon-app-releases/releases).)*
 
