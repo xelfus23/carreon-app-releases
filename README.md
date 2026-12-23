@@ -24,9 +24,8 @@ Pick the build that matches your device and environment:
 
 ## Which Build Should I Use?
 
-* **Preview (Phone):** Recommended for normal testing and demos on a physical Android phone.
-* **Dev (Phone):** Development build for testing on a physical Android phone with dev client features.
-* **Dev (Emulator):** Built specifically for running on an Android emulator.
+* **Preview:** Recommended for normal testing and demos on a physical Android phone.
+* **Development:** Development build for testing on a physical Android phone with dev client features.
 
 ## Troubleshooting
 
