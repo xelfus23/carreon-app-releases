@@ -8,10 +8,12 @@ This repository hosts compiled Android `.apk` builds for the **Carreon Fitness G
 
 Pick the build that matches your device and environment:
 
+<!-- DOWNLOADS_START -->
 | Build | Target | Downloads | Release Tag |
 | :--- | :--- | :--- | :--- |
 | **Development Build** | Android | [`carreon-fitness-app-v1.1.0-dev.1.apk`](https://github.com/xelfus23/carreon-app-releases/releases/download/v1.1.0-dev.1/carreon-gym-v1.1.0-dev.1.apk) | `v1.1.0-dev.1` |
 | **Preview Build** | Android | [`carreon-fitness-app-v1.2.0-preview.1.apk`](https://github.com/xelfus23/carreon-app-releases/releases/download/v1.2.0-preview.1/carreon-fitness-app-v1.2.0-preview.1.apk) | `v1.2.0-preview.1` |
+<!-- DOWNLOADS_END -->
 
 *(You can also browse all published versions on the [Releases page](https://github.com/xelfus23/carreon-app-releases/releases).)*
 
@@ -24,11 +26,11 @@ Pick the build that matches your device and environment:
 
 ## Which Build Should I Use?
 
-* **Preview:** Recommended for normal testing and demos on a physical Android phone.
-* **Development:** Development build for testing on a physical Android phone with dev client features.
+- **Preview:** Recommended for normal testing and demos on a physical Android phone.
+- **Development:** Development build for testing on a physical Android phone with dev client features.
 
 ## Troubleshooting
 
-* **App not installed / package conflict:** Uninstall any older version signed with a different key, then reinstall the `.apk`.
-* **Incompatible app / ABI error:** Make sure you downloaded the **Phone** build for a physical device and the **Emulator** build for an emulator.
-* **In-app updates:** Newer versions are announced via the app's version check and link directly to the corresponding release here.
+- **App not installed / package conflict:** Uninstall any older version signed with a different key, then reinstall the `.apk`.
+- **Incompatible app / ABI error:** Make sure you downloaded the **Phone** build for a physical device and the **Emulator** build for an emulator.
+- **In-app updates:** Newer versions are announced via the app's version check and link directly to the corresponding release here.
