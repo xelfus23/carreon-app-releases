@@ -11,8 +11,8 @@ Pick the build that matches your device and environment:
 <!-- DOWNLOADS_START -->
 | Build | Target | Downloads | Release Tag |
 | :--- | :--- | :--- | :--- |
-| **Development Build** | Android | [`carreon-fitness-app-v1.1.0-dev.1.apk`](https://github.com/xelfus23/carreon-app-releases/releases/download/v1.1.0-dev.1/carreon-gym-v1.1.0-dev.1.apk) | `v1.1.0-dev.1` |
-| **Preview Build** | Android | [`carreon-fitness-app-v1.2.0-preview.1.apk`](https://github.com/xelfus23/carreon-app-releases/releases/download/v1.2.0-preview.1/carreon-fitness-app-v1.2.0-preview.1.apk) | `v1.2.0-preview.1` |
+| **Development Build** | Android | [`carreon-gym-v1.1.0-dev.1.apk`](https://github.com/xelfus23/carreon-app-releases/releases/download/v1.1.0-dev.1/carreon-gym-v1.1.0-dev.1.apk) | `v1.1.0-dev.1` |
+| **Preview Build** | Android | [`carreon-fitness-app-v1.3.0-preview.1.apk`](https://github.com/xelfus23/carreon-app-releases/releases/download/v1.3.0-preview.1/carreon-fitness-app-v1.3.0-preview.1.apk) | `v1.3.0-preview.1` |
 <!-- DOWNLOADS_END -->
 
 *(You can also browse all published versions on the [Releases page](https://github.com/xelfus23/carreon-app-releases/releases).)*
