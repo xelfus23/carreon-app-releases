@@ -8,9 +8,11 @@ This repository hosts compiled Android `.apk` builds for the **Carreon Fitness G
 
 <!-- DOWNLOADS_START -->
 
-| Target | Downloads | Release Tag |
+| Variant | Downloads | Release Tag |
 | :--- | :--- | :--- |
-| Android | [`carreon-fitness-app-v1.0.0.apk`](https://github.com/xelfus23/carreon-app-releases/releases/download/v1.0.0/carreon-fitness-app-v1.0.0.apk) | `v1.0.0` |
+| production | [`carreon-fitness-app-v1.0.0.apk`](https://github.com/xelfus23/carreon-app-releases/releases/download/v1.0.0/carreon-fitness-app-v1.0.0.apk) | `v1.0.0` |
+| preview | *Pending* | — |
+| development | [`carreon-fitness-app-v1.1.0-dev.1.apk`](https://github.com/xelfus23/carreon-app-releases/releases/download/v1.1.0-dev.1/carreon-fitness-app-v1.1.0-dev.1.apk) | `v1.1.0-dev.1` |
 <!-- DOWNLOADS_END -->
 
 *(You can also browse all published versions on the [Releases page](https://github.com/xelfus23/carreon-app-releases/releases).)*
